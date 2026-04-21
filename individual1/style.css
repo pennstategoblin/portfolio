@@ -1,0 +1,21 @@
+body {
+    background-color: #7bb8f8;
+    font-family: sans-serif;
+}
+p {
+    color: #333333;
+}
+img{
+    border: 4px solid #d4af37;
+}
+h1, h2, h3{
+    color: #1a5276;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#special-header{
+    text-align: center;
+    background-color: #e2d410;
+}
+img{
+    box-shadow: 10px 10px 5px grey;
+}

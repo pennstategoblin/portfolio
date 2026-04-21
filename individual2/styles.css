@@ -1,0 +1,148 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+    background-color: #fafafa;
+}
+
+nav {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 1rem 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    align-items: center;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: #eee;
+}
+
+.featured-albums {
+    display: flex;
+    flex-direction: row;      
+    flex-wrap: nowrap;       
+    justify-content: center;  
+    align-items: flex-start;  
+    gap: 30px;
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.album-card {
+    text-align: center;
+    transition: transform 0.4s ease;
+    width: 200px;
+}
+
+.album-card:hover {
+    transform: translateY(25px) scale(1.15);
+}
+
+.bonus-info {
+    display: none;
+    font-size: 0.85rem;
+    color: #d9534f;
+    font-weight: bold;
+}
+
+.album-card:hover .bonus-info {
+    display: block;
+}
+
+.inventory-section {
+    width: 80%;
+    margin: 40px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 50px;
+}
+
+th {
+    background-color: #333;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.hero-box {
+    position: relative;
+    background: #333;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.est-badge {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background: #d9534f;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    border-radius: 3px;
+}
+
+.content-wrapper {
+    width: 80%;
+    margin: 40px auto;
+}
+
+.store-photo {
+    float: left;
+    margin-right: 30px;
+    margin-bottom: 20px;
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9rem;
+    border-top: 4px solid #d9534f;
+}
+
+.album-card img {
+    width: 180px;       
+    height: 180px;        
+    object-fit: cover;    
+    border-radius: 4px;  
+    margin-bottom: 10px;
+}
+
+.store-photo {
+    width: 400px;         
+    height: auto;          
+    border: 5px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
